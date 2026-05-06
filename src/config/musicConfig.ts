@@ -52,7 +52,7 @@ export const musicPlayerConfig: MusicPlayerConfig = {
 			{
 				name: "Spiral",
 				artist: "LONEMAN",
-				url: "/assets/music/spiral - LONGMAN.flac",
+				url: "/assets/music/spiral - LONGMAN.aac",
 				cover: "/assets/music/cover/PlayerAlbumCover_455129601778056270807.jpg",
 				lrc: "",
 			},
